@@ -7,8 +7,8 @@ export const Route = createFileRoute("/")({
     meta: [
       { title: "AI Engineer Tracker — Your roadmap to becoming an AI Engineer" },
       { name: "description", content: "Track your AI roadmap, projects, LeetCode, internships, and career goals in one premium dashboard." },
-      { property: "og:title", content: "AI Engineer Tracker" },
-      { property: "og:description", content: "Track your journey to becoming an AI Engineer." },
+      { property: "og:title", content: "AI Engineer Tracker — Your roadmap to becoming an AI Engineer" },
+      { property: "og:description", content: "Track your AI roadmap, projects, LeetCode, internships, and career goals in one premium dashboard." },
     ],
   }),
   component: Landing,
