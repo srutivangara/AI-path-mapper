@@ -14,7 +14,492 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      certifications: {
+        Row: {
+          completed: boolean
+          created_at: string
+          credential_url: string | null
+          id: string
+          issue_date: string | null
+          name: string
+          platform: string | null
+          user_id: string
+        }
+        Insert: {
+          completed?: boolean
+          created_at?: string
+          credential_url?: string | null
+          id?: string
+          issue_date?: string | null
+          name: string
+          platform?: string | null
+          user_id: string
+        }
+        Update: {
+          completed?: boolean
+          created_at?: string
+          credential_url?: string | null
+          id?: string
+          issue_date?: string | null
+          name?: string
+          platform?: string | null
+          user_id?: string
+        }
+        Relationships: []
+      }
+      github_contributions: {
+        Row: {
+          contribution_date: string
+          count: number
+          id: string
+          user_id: string
+        }
+        Insert: {
+          contribution_date: string
+          count?: number
+          id?: string
+          user_id: string
+        }
+        Update: {
+          contribution_date?: string
+          count?: number
+          id?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      github_entries: {
+        Row: {
+          commits: number
+          created_at: string
+          description: string | null
+          id: string
+          language: string | null
+          repo_name: string
+          repo_url: string | null
+          stars: number
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          commits?: number
+          created_at?: string
+          description?: string | null
+          id?: string
+          language?: string | null
+          repo_name: string
+          repo_url?: string | null
+          stars?: number
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          commits?: number
+          created_at?: string
+          description?: string | null
+          id?: string
+          language?: string | null
+          repo_name?: string
+          repo_url?: string | null
+          stars?: number
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      internships: {
+        Row: {
+          applied_date: string | null
+          company: string
+          created_at: string
+          id: string
+          interview_round: string | null
+          notes: string | null
+          result: string | null
+          resume_version: string | null
+          role: string
+          status: string
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          applied_date?: string | null
+          company: string
+          created_at?: string
+          id?: string
+          interview_round?: string | null
+          notes?: string | null
+          result?: string | null
+          resume_version?: string | null
+          role: string
+          status?: string
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          applied_date?: string | null
+          company?: string
+          created_at?: string
+          id?: string
+          interview_round?: string | null
+          notes?: string | null
+          result?: string | null
+          resume_version?: string | null
+          role?: string
+          status?: string
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      leetcode_entries: {
+        Row: {
+          created_at: string
+          difficulty: string
+          id: string
+          notes: string | null
+          problem_title: string
+          solved_at: string
+          url: string | null
+          user_id: string
+        }
+        Insert: {
+          created_at?: string
+          difficulty?: string
+          id?: string
+          notes?: string | null
+          problem_title: string
+          solved_at?: string
+          url?: string | null
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          difficulty?: string
+          id?: string
+          notes?: string | null
+          problem_title?: string
+          solved_at?: string
+          url?: string | null
+          user_id?: string
+        }
+        Relationships: []
+      }
+      leetcode_settings: {
+        Row: {
+          daily_goal: number
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          daily_goal?: number
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          daily_goal?: number
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      missions: {
+        Row: {
+          category: string
+          completed: boolean
+          completed_at: string | null
+          created_at: string
+          deadline: string | null
+          description: string | null
+          id: string
+          priority: string
+          recurring: string | null
+          title: string
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          category?: string
+          completed?: boolean
+          completed_at?: string | null
+          created_at?: string
+          deadline?: string | null
+          description?: string | null
+          id?: string
+          priority?: string
+          recurring?: string | null
+          title: string
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          category?: string
+          completed?: boolean
+          completed_at?: string | null
+          created_at?: string
+          deadline?: string | null
+          description?: string | null
+          id?: string
+          priority?: string
+          recurring?: string | null
+          title?: string
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      profiles: {
+        Row: {
+          avatar_url: string | null
+          bio: string | null
+          created_at: string
+          current_level: string | null
+          email: string | null
+          full_name: string | null
+          id: string
+          last_activity_date: string | null
+          learning_path: string | null
+          notifications_enabled: boolean
+          streak_days: number
+          theme: string | null
+          upcoming_goal: string | null
+          updated_at: string
+          weekly_hours: number
+          xp: number
+        }
+        Insert: {
+          avatar_url?: string | null
+          bio?: string | null
+          created_at?: string
+          current_level?: string | null
+          email?: string | null
+          full_name?: string | null
+          id: string
+          last_activity_date?: string | null
+          learning_path?: string | null
+          notifications_enabled?: boolean
+          streak_days?: number
+          theme?: string | null
+          upcoming_goal?: string | null
+          updated_at?: string
+          weekly_hours?: number
+          xp?: number
+        }
+        Update: {
+          avatar_url?: string | null
+          bio?: string | null
+          created_at?: string
+          current_level?: string | null
+          email?: string | null
+          full_name?: string | null
+          id?: string
+          last_activity_date?: string | null
+          learning_path?: string | null
+          notifications_enabled?: boolean
+          streak_days?: number
+          theme?: string | null
+          upcoming_goal?: string | null
+          updated_at?: string
+          weekly_hours?: number
+          xp?: number
+        }
+        Relationships: []
+      }
+      projects: {
+        Row: {
+          category: string
+          created_at: string
+          deadline: string | null
+          demo_url: string | null
+          description: string | null
+          difficulty: string
+          github_url: string | null
+          id: string
+          name: string
+          notes: string | null
+          progress: number
+          start_date: string | null
+          status: string
+          tech_stack: string[]
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          category?: string
+          created_at?: string
+          deadline?: string | null
+          demo_url?: string | null
+          description?: string | null
+          difficulty?: string
+          github_url?: string | null
+          id?: string
+          name: string
+          notes?: string | null
+          progress?: number
+          start_date?: string | null
+          status?: string
+          tech_stack?: string[]
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          category?: string
+          created_at?: string
+          deadline?: string | null
+          demo_url?: string | null
+          description?: string | null
+          difficulty?: string
+          github_url?: string | null
+          id?: string
+          name?: string
+          notes?: string | null
+          progress?: number
+          start_date?: string | null
+          status?: string
+          tech_stack?: string[]
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      resume_data: {
+        Row: {
+          certifications: Json
+          education: Json
+          email: string | null
+          experience: Json
+          full_name: string | null
+          links: Json
+          location: string | null
+          phone: string | null
+          projects: Json
+          skills: string[]
+          summary: string | null
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          certifications?: Json
+          education?: Json
+          email?: string | null
+          experience?: Json
+          full_name?: string | null
+          links?: Json
+          location?: string | null
+          phone?: string | null
+          projects?: Json
+          skills?: string[]
+          summary?: string | null
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          certifications?: Json
+          education?: Json
+          email?: string | null
+          experience?: Json
+          full_name?: string | null
+          links?: Json
+          location?: string | null
+          phone?: string | null
+          projects?: Json
+          skills?: string[]
+          summary?: string | null
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      roadmap_progress: {
+        Row: {
+          completed_at: string | null
+          created_at: string
+          id: string
+          notes: string | null
+          progress: number
+          section: string
+          status: string
+          topic_name: string
+          topic_slug: string
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          completed_at?: string | null
+          created_at?: string
+          id?: string
+          notes?: string | null
+          progress?: number
+          section: string
+          status?: string
+          topic_name: string
+          topic_slug: string
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          completed_at?: string | null
+          created_at?: string
+          id?: string
+          notes?: string | null
+          progress?: number
+          section?: string
+          status?: string
+          topic_name?: string
+          topic_slug?: string
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      study_sessions: {
+        Row: {
+          created_at: string
+          hours: number
+          id: string
+          notes: string | null
+          session_date: string
+          user_id: string
+        }
+        Insert: {
+          created_at?: string
+          hours?: number
+          id?: string
+          notes?: string | null
+          session_date?: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          hours?: number
+          id?: string
+          notes?: string | null
+          session_date?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      user_badges: {
+        Row: {
+          badge_key: string
+          earned_at: string
+          id: string
+          user_id: string
+        }
+        Insert: {
+          badge_key: string
+          earned_at?: string
+          id?: string
+          user_id: string
+        }
+        Update: {
+          badge_key?: string
+          earned_at?: string
+          id?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
