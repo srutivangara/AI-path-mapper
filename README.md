@@ -8,7 +8,10 @@ AI Path Mapper is a modern web application that helps aspiring AI/ML engineers p
 
 🔗 https://future-engineer-dash.lovable.app
 
-<img width="1800" height="418" alt="image" src="https://github.com/user-attachments/assets/ae2bf5bb-9fd5-4d34-b46a-46567ffb705b" />
+<img width="1901" height="1028" alt="Screenshot 2026-07-26 114225" src="https://github.com/user-attachments/assets/a5dafc69-6abe-467f-9ed5-bb7781bb9605" />
+
+https://github.com/user-attachments/assets/5f28e854-413e-419c-a4bb-7d8b5c11027f
+
 
 ## ✨ Features
 
@@ -64,19 +67,6 @@ src/
 public/
 supabase/
 ```
-
-## 🎯 Future Improvements
-
-- AI Study Planner
-- AI Mentor
-- Resume Builder
-- Internship Tracker
-- GitHub Progress Tracker
-- LeetCode Tracker
-- AI Mock Interview
-- Achievement Badges
-
-## 👩‍💻 Developer
 
 **Sruti Vangara**
 
