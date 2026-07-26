@@ -1,29 +1,95 @@
-# Welcome to your Lovable project
+<img width="1800" height="418" alt="image" src="https://github.com/user-attachments/assets/ae2bf5bb-9fd5-4d34-b46a-46567ffb705b" /># 🚀 AI Path Mapper
 
-This project was built with [Lovable](https://lovable.dev).
+AI Path Mapper is a modern web application that helps aspiring AI/ML engineers plan and track their learning journey through a structured roadmap. It provides topic-wise progress tracking, learning resources, and a clean dashboard to help users stay consistent while learning AI.
 
-## Build with Lovable
+> **This project was built using Lovable AI and customized, tested, and enhanced by me.**
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+## 🌐 Live Demo
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+🔗 https://future-engineer-dash.lovable.app
 
-## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+## ✨ Features
+
+- 📚 Structured AI/ML learning roadmap
+- 📊 Progress tracking
+- 🎯 Topic-wise learning path
+- 📖 Learning resources (Documentation & YouTube)
+- 📱 Responsive design
+- 🌙 Modern and clean UI
+- 🔐 User Authentication (Supabase)
+- ⚡ Fast and lightweight
+
+## 🛠️ Tech Stack
+
+- Lovable AI
+- React
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- Supabase
+- Vite
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/srutivangara/future-engineer-dash.git
+```
+
+Go to the project folder:
+
+```bash
+cd future-engineer-dash
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-## Built with
+## 📂 Project Structure
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+```
+src/
+public/
+supabase/
+```
+
+## 🎯 Future Improvements
+
+- AI Study Planner
+- AI Mentor
+- Resume Builder
+- Internship Tracker
+- GitHub Progress Tracker
+- LeetCode Tracker
+- AI Mock Interview
+- Achievement Badges
+
+## 👩‍💻 Developer
+
+**Sruti Vangara**
+
+- GitHub: https://github.com/srutivangara
+- LinkedIn: https://www.linkedin.com/in/srutivangara
+
+## 🙏 Acknowledgements
+
+This project was initially generated using **Lovable AI** and further customized, tested, and enhanced by me to improve functionality, user experience, and overall design.
+
+## ⭐ Support
+
+If you found this project useful, please consider giving it a ⭐ on GitHub.
+
+---
+Made with ❤️ by **Sruti Vangara**
