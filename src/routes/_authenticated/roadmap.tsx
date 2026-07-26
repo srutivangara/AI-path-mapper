@@ -119,13 +119,13 @@ function TopicCard({ section, topic, row, onSave }: { section: string; topic: Ro
         </Button>
       </div>
       <div className="mt-3 flex flex-wrap items-center gap-2">
-        <a href={`https://www.google.com/search?q=${encodeURIComponent(topic.name + " tutorial")}`} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-md border border-border px-2 py-1 text-xs hover:bg-accent">
+        <a href={`https://www.google.com/search?q=${encodeURIComponent(topic.name + " tutorial")}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 rounded-md border border-border px-2 py-1 text-xs hover:bg-accent">
           <BookOpen className="h-3 w-3" /> Docs
         </a>
-        <a href={`https://www.youtube.com/results?search_query=${encodeURIComponent(topic.name)}`} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-md border border-border px-2 py-1 text-xs hover:bg-accent">
+        <a href={`https://www.youtube.com/results?search_query=${encodeURIComponent(topic.name)}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 rounded-md border border-border px-2 py-1 text-xs hover:bg-accent">
           <Youtube className="h-3 w-3" /> YouTube
         </a>
-        <a href={`https://leetcode.com/problemset/?search=${encodeURIComponent(topic.name)}`} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-md border border-border px-2 py-1 text-xs hover:bg-accent">
+        <a href={`https://leetcode.com/problemset/?search=${encodeURIComponent(topic.name)}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 rounded-md border border-border px-2 py-1 text-xs hover:bg-accent">
           <ExternalLink className="h-3 w-3" /> Practice
         </a>
         <Dialog open={open} onOpenChange={setOpen}>

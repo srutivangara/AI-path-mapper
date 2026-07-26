@@ -43,7 +43,7 @@ function Page() {
               <div className="mt-3 font-semibold">{c.name}</div>
               <div className="text-sm text-muted-foreground">{c.platform}</div>
               <div className="mt-2 text-xs text-muted-foreground">{c.issue_date}</div>
-              {c.credential_url && <a href={c.credential_url} target="_blank" rel="noreferrer" className="mt-3 inline-flex items-center gap-1 text-xs text-primary hover:underline"><ExternalLink className="h-3 w-3" /> Verify</a>}
+              {c.credential_url && <a href={c.credential_url} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex items-center gap-1 text-xs text-primary hover:underline"><ExternalLink className="h-3 w-3" /> Verify</a>}
             </Card>
           ))}
         </div>
