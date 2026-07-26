@@ -26,13 +26,11 @@ https://github.com/user-attachments/assets/5f28e854-413e-419c-a4bb-7d8b5c11027f
 
 ## 🛠️ Tech Stack
 
-- Lovable AI
-- React
-- TypeScript
-- Tailwind CSS
-- shadcn/ui
-- Supabase
-- Vite
+![React](https://img.shields.io/badge/React-20232A?logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase) 
+![Lovable](https://img.shields.io/badge/Built%20with-Lovable-purple)
 
 ## 🚀 Getting Started
 
