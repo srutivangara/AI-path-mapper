@@ -115,7 +115,7 @@ function LeetPage() {
                 <div className="truncate font-medium">{e.problem_title}</div>
                 <div className="text-xs text-muted-foreground">{e.solved_at}</div>
               </div>
-              {e.url && <a href={e.url} target="_blank" rel="noreferrer" className="text-xs text-primary hover:underline">Open</a>}
+              {e.url && <a href={e.url} target="_blank" rel="noopener noreferrer" className="text-xs text-primary hover:underline">Open</a>}
               <Button variant="ghost" size="icon" onClick={() => del.mutate(e.id)}><Trash2 className="h-4 w-4 text-destructive" /></Button>
             </Card>
           ))}

@@ -91,7 +91,7 @@ function GithubPage() {
               <Card key={r.id} className="p-4">
                 <div className="flex items-start justify-between gap-2">
                   <div>
-                    <a href={r.repo_url ?? "#"} target="_blank" rel="noreferrer" className="font-semibold hover:text-primary">{r.repo_name}</a>
+                    <a href={r.repo_url ?? "#"} target="_blank" rel="noopener noreferrer" className="font-semibold hover:text-primary">{r.repo_name}</a>
                     {r.description && <p className="mt-1 text-sm text-muted-foreground">{r.description}</p>}
                     <div className="mt-2 flex items-center gap-3 text-xs text-muted-foreground">
                       <span className="inline-flex items-center gap-1"><Star className="h-3 w-3" /> {r.stars}</span>

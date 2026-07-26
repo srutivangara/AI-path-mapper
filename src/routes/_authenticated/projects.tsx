@@ -68,8 +68,8 @@ function ProjectsPage() {
                 <Progress value={p.progress} className="mt-1 h-1.5" />
               </div>
               <div className="mt-4 flex gap-2">
-                {p.github_url && <a href={p.github_url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-md border border-border px-2 py-1 text-xs hover:bg-accent"><Github className="h-3 w-3" /> Code</a>}
-                {p.demo_url && <a href={p.demo_url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-md border border-border px-2 py-1 text-xs hover:bg-accent"><ExternalLink className="h-3 w-3" /> Demo</a>}
+                {p.github_url && <a href={p.github_url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 rounded-md border border-border px-2 py-1 text-xs hover:bg-accent"><Github className="h-3 w-3" /> Code</a>}
+                {p.demo_url && <a href={p.demo_url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 rounded-md border border-border px-2 py-1 text-xs hover:bg-accent"><ExternalLink className="h-3 w-3" /> Demo</a>}
                 {p.deadline && <span className="text-xs text-muted-foreground">Due {p.deadline}</span>}
               </div>
             </Card>
