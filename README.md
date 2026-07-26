@@ -1,4 +1,4 @@
-<img width="1800" height="418" alt="image" src="https://github.com/user-attachments/assets/ae2bf5bb-9fd5-4d34-b46a-46567ffb705b" /># 🚀 AI Path Mapper
+# 🚀 AI Path Mapper
 
 AI Path Mapper is a modern web application that helps aspiring AI/ML engineers plan and track their learning journey through a structured roadmap. It provides topic-wise progress tracking, learning resources, and a clean dashboard to help users stay consistent while learning AI.
 
@@ -8,7 +8,7 @@ AI Path Mapper is a modern web application that helps aspiring AI/ML engineers p
 
 🔗 https://future-engineer-dash.lovable.app
 
-
+<img width="1800" height="418" alt="image" src="https://github.com/user-attachments/assets/ae2bf5bb-9fd5-4d34-b46a-46567ffb705b" />
 
 ## ✨ Features
 
